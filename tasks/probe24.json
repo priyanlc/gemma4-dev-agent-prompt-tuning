@@ -1,0 +1,224 @@
+{
+ "budget": [
+  {
+   "id": "fastapi_11355",
+   "functions": 2,
+   "contract_ids": 0,
+   "floor111": {
+    "resolved": false,
+    "tool_calls": 28
+   }
+  },
+  {
+   "id": "fastapi_14512",
+   "functions": 2,
+   "contract_ids": 0,
+   "floor111": {
+    "resolved": false,
+    "tool_calls": 28
+   }
+  },
+  {
+   "id": "rich_4076",
+   "functions": 1,
+   "contract_ids": 0,
+   "floor111": {
+    "resolved": false,
+    "tool_calls": 28
+   }
+  },
+  {
+   "id": "fastapi_15280",
+   "functions": 3,
+   "contract_ids": 0,
+   "floor111": {
+    "resolved": false,
+    "tool_calls": 28
+   }
+  },
+  {
+   "id": "fastapi_14266",
+   "functions": 1,
+   "contract_ids": 0,
+   "floor111": {
+    "resolved": false,
+    "tool_calls": 28
+   }
+  },
+  {
+   "id": "fastapi_14487",
+   "functions": 2,
+   "contract_ids": 0,
+   "floor111": {
+    "resolved": false,
+    "tool_calls": 28
+   }
+  },
+  {
+   "id": "fastapi_15800",
+   "functions": 35,
+   "contract_ids": 3,
+   "floor111": {
+    "resolved": false,
+    "tool_calls": 28
+   }
+  },
+  {
+   "id": "rich_3905",
+   "functions": 1,
+   "contract_ids": 2,
+   "floor111": {
+    "resolved": true,
+    "tool_calls": 28
+   }
+  }
+ ],
+ "boundary": [
+  {
+   "id": "fastapi_14609",
+   "functions": 43,
+   "contract_ids": 1,
+   "floor111": {
+    "resolved": false,
+    "tool_calls": 28
+   }
+  },
+  {
+   "id": "fastapi_15030",
+   "functions": 21,
+   "contract_ids": 0,
+   "floor111": {
+    "resolved": false,
+    "tool_calls": 15
+   }
+  },
+  {
+   "id": "rich_4070",
+   "functions": 20,
+   "contract_ids": 18,
+   "floor111": {
+    "resolved": false,
+    "tool_calls": 28
+   }
+  },
+  {
+   "id": "fastapi_14262",
+   "functions": 19,
+   "contract_ids": 7,
+   "floor111": {
+    "resolved": false,
+    "tool_calls": 28
+   }
+  },
+  {
+   "id": "rich_3061",
+   "functions": 14,
+   "contract_ids": 0,
+   "floor111": {
+    "resolved": false,
+    "tool_calls": 28
+   }
+  },
+  {
+   "id": "fastapi_14099",
+   "functions": 13,
+   "contract_ids": 3,
+   "floor111": {
+    "resolved": false,
+    "tool_calls": 27
+   }
+  },
+  {
+   "id": "fastapi_15785",
+   "functions": 13,
+   "contract_ids": 0,
+   "floor111": {
+    "resolved": false,
+    "tool_calls": 28
+   }
+  },
+  {
+   "id": "fastapi_14371",
+   "functions": 12,
+   "contract_ids": 0,
+   "floor111": {
+    "resolved": false,
+    "tool_calls": 24
+   }
+  }
+ ],
+ "contract": [
+  {
+   "id": "fastapi_13786",
+   "functions": 9,
+   "contract_ids": 8,
+   "floor111": {
+    "resolved": false,
+    "tool_calls": 20
+   }
+  },
+  {
+   "id": "fastapi_14953",
+   "functions": 6,
+   "contract_ids": 4,
+   "floor111": {
+    "resolved": false,
+    "tool_calls": 25
+   }
+  },
+  {
+   "id": "fastapi_14964",
+   "functions": 0,
+   "contract_ids": 4,
+   "floor111": {
+    "resolved": false,
+    "tool_calls": 12
+   }
+  },
+  {
+   "id": "fastapi_14306",
+   "functions": 9,
+   "contract_ids": 3,
+   "floor111": {
+    "resolved": false,
+    "tool_calls": 28
+   }
+  },
+  {
+   "id": "rich_3894",
+   "functions": 1,
+   "contract_ids": 2,
+   "floor111": {
+    "resolved": true,
+    "tool_calls": 11
+   }
+  },
+  {
+   "id": "fastapi_14786",
+   "functions": 1,
+   "contract_ids": 2,
+   "floor111": {
+    "resolved": true,
+    "tool_calls": 6
+   }
+  },
+  {
+   "id": "rich_3052",
+   "functions": 5,
+   "contract_ids": 2,
+   "floor111": {
+    "resolved": false,
+    "tool_calls": 10
+   }
+  },
+  {
+   "id": "fastapi_13713",
+   "functions": 3,
+   "contract_ids": 2,
+   "floor111": {
+    "resolved": false,
+    "tool_calls": 28
+   }
+  }
+ ]
+}

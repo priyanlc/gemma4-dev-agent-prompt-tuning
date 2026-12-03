@@ -1,0 +1,6 @@
+# build.log — first-bootstrap provenance on the DGX Spark
+
+Written once per environment when the loop is first bootstrapped there. Not yet written for this repo:
+the Spark environment predates it (set up 2026-11-01/02 for the gemma4 project; see spark-setup.md and
+FRICTION F-001..F-003 for what that bootstrap hit). Append the first `check_install.py` output and the
+first smoke run here when the repo is cloned on the Spark.

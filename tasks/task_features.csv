@@ -1,0 +1,130 @@
+task_id,repository,created,issue_chars,fix_files,fix_lines_added,fix_lines_removed,fix_lines_changed,test_files,test_lines_added,sound,split,runs,resolved_runs,resolve_rate,group
+fastapi_15661,fastapi/fastapi,2026-05-31,1025,1,216,0,216,1,307,1,development,8.0,0.0,0.0,never resolved
+fastapi_15588,fastapi/fastapi,2026-05-23,1891,1,18,5,23,1,9,1,development,8.0,0.0,0.0,never resolved
+fastapi_15589,fastapi/fastapi,2026-05-23,1247,1,4,0,4,1,35,1,development,8.0,0.0,0.0,never resolved
+fastapi_15030,fastapi/fastapi,2026-03-01,148,9,525,35,560,6,970,1,development,8.0,0.0,0.0,never resolved
+fastapi_14962,fastapi/fastapi,2026-02-22,210,3,49,6,55,3,101,1,development,8.0,0.0,0.0,never resolved
+fastapi_15280,fastapi/fastapi,2026-04-01,64,2,71,1,72,1,17,1,development,8.0,0.0,0.0,never resolved
+fastapi_14964,fastapi/fastapi,2026-02-22,370,1,44,8,52,4,94,1,development,8.0,0.0,0.0,never resolved
+fastapi_15023,fastapi/fastapi,2026-02-27,112,1,18,8,26,1,15,1,development,8.0,0.0,0.0,never resolved
+fastapi_14986,fastapi/fastapi,2026-02-24,1000,2,25,9,34,2,112,1,development,8.0,0.0,0.0,never resolved
+fastapi_14978,fastapi/fastapi,2026-02-23,112,3,81,1,82,5,241,1,development,8.0,0.0,0.0,never resolved
+requests_7505,psf/requests,2026-06-09,518,2,9,7,16,1,15,1,development,8.0,2.0,0.25,separates configurations
+requests_7502,psf/requests,2026-06-08,67,1,3,1,4,1,11,0,,,,,
+requests_7433,psf/requests,2026-05-12,498,1,3,3,6,1,15,0,,,,,
+requests_7427,psf/requests,2026-05-11,394,1,4,2,6,1,23,1,development,8.0,6.0,0.75,separates configurations
+requests_7315,psf/requests,2026-05-10,694,1,0,2,2,1,2,1,development,8.0,2.0,0.25,separates configurations
+requests_7328,psf/requests,2026-04-05,580,1,1,2,3,1,8,1,development,8.0,1.0,0.125,separates configurations
+requests_7309,psf/requests,2026-03-30,406,1,6,9,15,1,4,1,development,8.0,7.0,0.875,separates configurations
+requests_7205,psf/requests,2026-02-13,609,1,1,1,2,1,10,1,development,8.0,7.0,0.875,separates configurations
+rich_4070,Textualize/rich,2026-04-11,3096,9,71,57,128,2,3,1,held_out,3.0,0.0,0.0,never resolved
+rich_4077,Textualize/rich,2026-04-12,66,1,3,0,3,1,17,1,held_out,3.0,1.0,0.333,separates configurations
+rich_4079,Textualize/rich,2026-04-12,71,1,4,3,7,1,16,1,held_out,3.0,0.0,0.0,never resolved
+rich_4076,Textualize/rich,2026-04-12,71,1,3,3,6,1,23,1,held_out,3.0,0.0,0.0,never resolved
+rich_4075,Textualize/rich,2026-04-11,101,1,12,3,15,1,6,1,held_out,3.0,0.0,0.0,never resolved
+rich_4006,Textualize/rich,2026-02-19,96,1,33,12,45,1,38,0,,,,,
+fastapi_14258,fastapi/fastapi,2026-02-10,418,1,4,0,4,1,12,1,development,8.0,0.0,0.0,never resolved
+fastapi_14851,fastapi/fastapi,2026-02-06,464,1,153,4,157,1,76,0,,,,,
+fastapi_14873,fastapi/fastapi,2026-02-09,674,1,11,10,21,1,60,1,development,8.0,3.0,0.375,separates configurations
+fastapi_13920,fastapi/fastapi,2026-02-05,225,1,4,0,4,1,27,1,development,8.0,0.0,0.0,never resolved
+fastapi_14794,fastapi/fastapi,2026-02-05,816,1,3,2,5,1,173,1,development,8.0,8.0,1.0,always resolved
+fastapi_14786,fastapi/fastapi,2026-02-04,2303,1,1,1,2,2,12,1,development,8.0,8.0,1.0,always resolved
+fastapi_14492,fastapi/fastapi,2026-02-04,159,1,1,1,2,1,1,1,development,8.0,2.0,0.25,separates configurations
+fastapi_14479,fastapi/fastapi,2026-02-04,2455,1,1,1,2,1,16,1,development,8.0,0.0,0.0,never resolved
+fastapi_14463,fastapi/fastapi,2026-02-04,10095,1,2,1,3,1,123,1,development,8.0,6.0,0.75,separates configurations
+fastapi_12942,fastapi/fastapi,2025-10-08,1392,1,3,0,3,1,188,1,development,8.0,1.0,0.125,separates configurations
+fastapi_14099,fastapi/fastapi,2025-09-29,644,5,346,131,477,6,284,1,development,8.0,0.0,0.0,never resolved
+fastapi_14609,fastapi/fastapi,2025-12-27,144,20,192,1855,2047,8,32,1,development,8.0,0.0,0.0,never resolved
+fastapi_14372,fastapi/fastapi,2025-11-19,1160,2,4,3,7,1,25,1,development,8.0,8.0,1.0,always resolved
+fastapi_14349,fastapi/fastapi,2025-11-13,169,1,6,6,12,1,72,1,development,8.0,1.0,0.125,separates configurations
+fastapi_14512,fastapi/fastapi,2025-12-12,289,1,48,4,52,1,207,1,development,8.0,0.0,0.0,never resolved
+fastapi_14487,fastapi/fastapi,2025-12-10,204,1,5,2,7,1,2,1,development,8.0,0.0,0.0,never resolved
+fastapi_11355,fastapi/fastapi,2025-12-04,299,1,9,2,11,1,26,1,development,8.0,0.0,0.0,never resolved
+fastapi_14485,fastapi/fastapi,2025-12-10,317,1,13,6,19,1,80,1,development,8.0,0.0,0.0,never resolved
+fastapi_14482,fastapi/fastapi,2025-12-10,266,1,25,7,32,1,141,1,development,8.0,0.0,0.0,never resolved
+fastapi_14306,fastapi/fastapi,2025-12-06,2791,2,121,16,137,1,168,1,development,8.0,0.0,0.0,never resolved
+fastapi_14458,fastapi/fastapi,2025-12-05,591,1,6,1,7,1,32,1,development,8.0,8.0,1.0,always resolved
+fastapi_14459,fastapi/fastapi,2025-12-04,815,3,49,22,71,2,149,1,development,8.0,4.0,0.5,separates configurations
+fastapi_14448,fastapi/fastapi,2025-12-04,1226,2,82,24,106,1,376,1,development,8.0,0.0,0.0,never resolved
+fastapi_14455,fastapi/fastapi,2025-12-04,283,1,11,2,13,1,131,1,development,8.0,0.0,0.0,never resolved
+fastapi_9753,fastapi/fastapi,2025-12-02,689,1,5,2,7,1,251,1,development,8.0,0.0,0.0,never resolved
+fastapi_14430,fastapi/fastapi,2025-12-02,335,1,2,2,4,1,14,1,development,8.0,3.0,0.375,separates configurations
+fastapi_5077,fastapi/fastapi,2025-12-02,2679,1,4,2,6,2,40,1,development,8.0,4.0,0.5,separates configurations
+fastapi_9555,fastapi/fastapi,2025-12-02,2934,1,14,8,22,1,77,1,development,8.0,7.0,0.875,separates configurations
+fastapi_14361,fastapi/fastapi,2025-12-02,96,1,1,1,2,1,92,1,development,8.0,7.0,0.875,separates configurations
+fastapi_13207,fastapi/fastapi,2025-12-02,354,1,12,2,14,1,5,1,development,8.0,1.0,0.125,separates configurations
+fastapi_14360,fastapi/fastapi,2025-12-02,753,1,1,2,3,1,76,1,development,8.0,5.0,0.625,separates configurations
+fastapi_14356,fastapi/fastapi,2025-12-02,1481,1,9,2,11,2,112,0,,,,,
+fastapi_5624,fastapi/fastapi,2025-11-30,63,1,3,1,4,1,45,1,development,8.0,0.0,0.0,never resolved
+fastapi_14419,fastapi/fastapi,2025-11-30,689,2,42,20,62,2,153,1,development,8.0,0.0,0.0,never resolved
+fastapi_14301,fastapi/fastapi,2025-11-08,739,1,4,1,5,1,63,1,development,8.0,8.0,1.0,always resolved
+fastapi_14262,fastapi/fastapi,2025-11-03,2437,10,196,70,266,3,412,1,development,8.0,0.0,0.0,never resolved
+fastapi_14266,fastapi/fastapi,2025-10-31,247,1,8,10,18,1,60,1,development,8.0,0.0,0.0,never resolved
+fastapi_14246,fastapi/fastapi,2025-10-29,273,1,24,4,28,2,205,1,development,8.0,0.0,0.0,never resolved
+fastapi_14186,fastapi/fastapi,2025-10-20,1009,10,266,98,364,3,17,0,,,,,
+fastapi_9425,fastapi/fastapi,2025-09-20,235,1,2,0,2,1,17,1,development,8.0,1.0,0.125,separates configurations
+fastapi_13713,fastapi/fastapi,2025-09-20,756,2,31,0,31,2,10,1,development,8.0,0.0,0.0,never resolved
+fastapi_14077,fastapi/fastapi,2025-09-16,677,3,5,6,11,1,1,0,,,,,
+rich_3718,Textualize/rich,2025-06-24,749,1,3,4,7,1,48,1,held_out,3.0,2.0,0.667,separates configurations
+rich_3934,Textualize/rich,2026-01-22,64,2,17,3,20,1,18,1,held_out,3.0,0.0,0.0,never resolved
+rich_3953,Textualize/rich,2026-02-01,130,1,16,10,26,1,17,1,held_out,3.0,0.0,0.0,never resolved
+rich_3944,Textualize/rich,2026-01-24,63,1,1,1,2,1,6,1,held_out,3.0,0.0,0.0,never resolved
+rich_3942,Textualize/rich,2026-01-24,54,2,43,27,70,3,9,1,held_out,3.0,0.0,0.0,never resolved
+rich_3938,Textualize/rich,2026-01-23,89,2,40,5,45,2,32,1,held_out,3.0,0.0,0.0,never resolved
+rich_3882,Textualize/rich,2026-01-23,652,1,1,1,2,1,13,1,held_out,3.0,1.0,0.333,separates configurations
+rich_3894,Textualize/rich,2026-01-23,1974,1,4,0,4,1,13,1,held_out,3.0,3.0,1.0,always resolved
+rich_3935,Textualize/rich,2026-01-23,75,1,13,3,16,2,30,1,held_out,3.0,0.0,0.0,never resolved
+rich_3905,Textualize/rich,2026-01-23,1672,1,4,3,7,1,24,1,held_out,3.0,3.0,1.0,always resolved
+rich_3930,Textualize/rich,2026-01-22,1224,26,12170,544,12714,3,189,1,held_out,3.0,0.0,0.0,never resolved
+httpx_3672,encode/httpx,2025-09-19,243,7,57,22,79,1,5,1,development,8.0,2.0,0.25,separates configurations
+fastapi_14791,fastapi/fastapi,2026-02-04,591,1,2,0,2,29,72,1,development,8.0,1.0,0.125,separates configurations
+fastapi_15800,fastapi/fastapi,2026-06-20,1236,8,649,5,654,1,858,1,development,8.0,0.0,0.0,never resolved
+fastapi_15785,fastapi/fastapi,2026-06-18,1263,2,66,15,81,1,104,1,development,8.0,0.0,0.0,never resolved
+fastapi_14371,fastapi/fastapi,2025-12-12,397,4,46,16,62,23,309,1,development,8.0,0.0,0.0,never resolved
+fastapi_14605,fastapi/fastapi,2025-12-26,242,7,28,16,44,12,38,1,development,8.0,1.0,0.125,separates configurations
+fastapi_15763,fastapi/fastapi,2026-06-15,1064,1,10,3,13,1,55,1,development,8.0,0.0,0.0,never resolved
+fastapi_14583,fastapi/fastapi,2025-12-21,104,2,24,0,24,18,778,1,development,8.0,0.0,0.0,never resolved
+fastapi_15745,fastapi/fastapi,2026-06-14,4304,4,939,291,1230,2,858,0,,,,,
+fastapi_14297,fastapi/fastapi,2025-12-02,1219,1,7,0,7,2,54,1,development,8.0,7.0,0.875,separates configurations
+fastapi_14303,fastapi/fastapi,2025-12-02,2644,1,6,2,8,1,47,1,development,8.0,4.0,0.5,separates configurations
+fastapi_13537,fastapi/fastapi,2025-12-02,1650,1,2,1,3,1,35,1,development,8.0,4.0,0.5,separates configurations
+fastapi_14953,fastapi/fastapi,2026-02-21,1775,4,102,2,104,11,303,1,development,8.0,0.0,0.0,never resolved
+fastapi_13786,fastapi/fastapi,2025-11-24,5328,11,176,83,259,17,46,1,development,8.0,0.0,0.0,never resolved
+fastapi_14616,fastapi/fastapi,2026-02-05,1176,1,10,2,12,1,63,1,development,8.0,2.0,0.25,separates configurations
+fastapi_11194,fastapi/fastapi,2025-09-20,617,1,3,4,7,1,90,1,development,8.0,2.0,0.25,separates configurations
+requests_6757,psf/requests,2024-07-30,268,2,16,1,17,1,24,0,,,,,
+requests_6629,psf/requests,2024-02-22,836,1,10,0,10,1,10,0,,,,,
+requests_6644,psf/requests,2024-02-23,295,1,3,0,3,1,8,1,development,8.0,5.0,0.625,separates configurations
+requests_6589,psf/requests,2024-02-23,237,1,3,0,3,1,17,0,,,,,
+requests_6592,psf/requests,2023-12-16,239,1,1,1,2,1,15,0,,,,,
+rich_3180,Textualize/rich,2023-11-14,1189,2,89,38,127,2,85,1,held_out,3.0,0.0,0.0,never resolved
+rich_3486,Textualize/rich,2024-09-11,98,3,74,24,98,1,31,0,,,,,
+rich_3777,Textualize/rich,2025-06-23,341,2,12,1,13,1,25,1,held_out,3.0,0.0,0.0,never resolved
+rich_3468,Textualize/rich,2024-08-26,146,1,36,6,42,1,21,1,held_out,3.0,0.0,0.0,never resolved
+rich_3782,Textualize/rich,2025-06-23,68,1,24,5,29,1,41,1,held_out,3.0,0.0,0.0,never resolved
+rich_3772,Textualize/rich,2025-06-19,131,1,29,16,45,1,24,0,,,,,
+rich_3296,Textualize/rich,2024-07-01,818,1,1,3,4,1,17,1,held_out,3.0,3.0,1.0,always resolved
+rich_3675,Textualize/rich,2025-03-28,168,2,28,13,41,1,151,1,held_out,3.0,0.0,0.0,never resolved
+rich_3676,Textualize/rich,2025-03-28,42,2,12,1,13,1,15,1,held_out,3.0,1.0,0.333,separates configurations
+rich_3518,Textualize/rich,2024-10-04,658,1,1,1,2,1,19,1,held_out,3.0,3.0,1.0,always resolved
+rich_3535,Textualize/rich,2024-10-22,193,2,7,1,8,1,21,1,held_out,3.0,0.0,0.0,never resolved
+rich_3521,Textualize/rich,2024-10-04,80,1,16,19,35,1,21,1,held_out,3.0,1.0,0.333,separates configurations
+rich_3506,Textualize/rich,2024-09-28,115,1,15,2,17,1,29,1,held_out,3.0,1.0,0.333,separates configurations
+rich_3480,Textualize/rich,2024-09-06,81,1,2,2,4,1,11,0,,,,,
+rich_3472,Textualize/rich,2024-08-26,88,1,3,1,4,1,20,1,held_out,3.0,0.0,0.0,never resolved
+rich_3454,Textualize/rich,2024-08-26,865,1,1,1,2,1,1,1,held_out,3.0,2.0,0.667,separates configurations
+rich_3471,Textualize/rich,2024-08-26,86,1,1,0,1,1,20,1,held_out,3.0,0.0,0.0,never resolved
+rich_3470,Textualize/rich,2024-08-26,74,1,1,1,2,1,21,1,held_out,3.0,0.0,0.0,never resolved
+rich_3469,Textualize/rich,2024-08-26,75,1,1,1,2,1,28,1,held_out,3.0,0.0,0.0,never resolved
+rich_3052,Textualize/rich,2024-07-01,863,1,29,5,34,1,19,1,held_out,3.0,0.0,0.0,never resolved
+rich_3278,Textualize/rich,2024-07-01,1216,1,1,0,1,1,14,1,held_out,3.0,0.0,0.0,never resolved
+rich_2943,Textualize/rich,2024-07-01,473,1,1,1,2,1,14,1,held_out,3.0,1.0,0.333,separates configurations
+rich_2725,Textualize/rich,2024-07-01,1779,1,5,5,10,1,129,1,held_out,3.0,1.0,0.333,separates configurations
+rich_3105,Textualize/rich,2023-11-07,452,1,1,1,2,1,3,1,held_out,3.0,0.0,0.0,never resolved
+rich_3130,Textualize/rich,2023-09-17,878,1,5,7,12,1,35,1,held_out,3.0,2.0,0.667,separates configurations
+rich_3043,Textualize/rich,2023-07-29,286,1,1,1,2,1,3,1,held_out,3.0,1.0,0.333,separates configurations
+rich_3067,Textualize/rich,2023-07-31,584,1,1,1,2,1,10,1,held_out,3.0,2.0,0.667,separates configurations
+rich_3006,Textualize/rich,2023-07-29,677,1,1,1,2,1,40,1,held_out,3.0,3.0,1.0,always resolved
+rich_3064,Textualize/rich,2023-07-29,76,1,8,9,17,1,8,1,held_out,3.0,0.0,0.0,never resolved
+rich_3063,Textualize/rich,2023-07-29,85,1,3,1,4,1,13,1,held_out,3.0,0.0,0.0,never resolved
+rich_3061,Textualize/rich,2023-07-29,411,1,67,24,91,2,112,1,held_out,3.0,0.0,0.0,never resolved

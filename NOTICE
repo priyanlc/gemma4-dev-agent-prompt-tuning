@@ -1,0 +1,16 @@
+gemma4-dev-agent-prompt-tuning
+Copyright 2026 Priyan Chandrapala
+
+This product includes a submission bundle (bundle/agent.yaml, bundle/eval_config.yaml,
+bundle/configs/sampling.yaml, bundle/prompts/system.md) copied from
+"Gemma 4 Agent: Budget-Fit Single Agent" by Wilmer E. Henao (Kaggle user verracodeguacas),
+https://www.kaggle.com/code/verracodeguacas/gemma-4-agent-budget-fit-single-agent,
+licensed under the Apache License, Version 2.0. Modifications are recorded in git history
+and BRANCH_NOTES.md.
+
+tasks/task_features.csv, tasks/dev13.txt, tasks/disc40.txt and tasks/sound111.txt derive from
+the Kaggle dataset "gemma-4-task-soundness-and-local-results" by Dmitrii Gluzdov,
+licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/.
+
+The autoresearch methodology follows https://github.com/karpathy/autoresearch (Andrej Karpathy)
+and https://github.com/priyanlc/autoresearch-sft-grpo.
