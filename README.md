@@ -1,6 +1,5 @@
 # gemma4-dev-agent-prompt-tuning — Gemma 4 Developer Agent
 
-Formerly `autoresearch-agent-config` (renamed 2026-12-01).
 
 A Karpathy-style [autoresearch](https://github.com/karpathy/autoresearch) loop, in the shape of
 [autoresearch-sft-grpo](https://github.com/priyanlc/autoresearch-sft-grpo), applied to the
